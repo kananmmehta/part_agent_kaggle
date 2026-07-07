@@ -130,3 +130,8 @@ This opens the MCP Inspector so you can call `estimate_grocery_price` and
 - Real grocery API integration in the MCP server instead of the mock price table.
 - A follow-up **RSVP Agent** that tracks responses over time (would need a
   real, consented storage layer - out of scope for this privacy-first demo).
+
+<p align="center">
+  Made with ❤️ for <strong>AI Agents: Intensive Vibe Coding Capstone Project</strong><br/>
+  <sub>Kaggle × Google — 5-Day AI Agents Intensive</sub>
+</p>
